@@ -3,59 +3,160 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Simple Website</title>
+    <title>Dream Travel - Explore the World</title>
 
     <style>
         body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f4;
             margin: 0;
-            padding: 20px;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+        }
+
+        /* Header Section */
+        header {
+            background-image: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e');
+            background-size: cover;
+            background-position: center;
+            height: 60vh;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: center;
             text-align: center;
         }
 
-        header {
+        header h1 {
+            font-size: 3.5rem;
+            background: rgba(0,0,0,0.5);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        /* Navigation */
+        nav {
             background: #0078d7;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
             color: white;
-            padding: 20px 0;
-            border-radius: 8px;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
         }
 
-        h1 {
-            margin: 0;
+        nav a:hover {
+            text-decoration: underline;
         }
 
-        .content {
-            background: white;
-            margin-top: 20px;
+        /* Section Styling */
+        .section {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 20px;
+            font-size: 2rem;
+        }
+
+        /* Destinations Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
             padding: 20px;
-            border-radius: 8px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
             box-shadow: 0 0 10px rgba(0,0,0,0.1);
         }
 
-        footer {
-            margin-top: 20px;
-            padding: 10px;
+        .card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .card h3 {
+            margin: 15px;
+        }
+
+        .card p {
+            margin: 0 15px 20px 15px;
             color: #555;
+        }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: white;
+            padding: 15px;
+            text-align: center;
         }
     </style>
 </head>
 
 <body>
 
+<!-- Header -->
 <header>
-    <h1>Welcome to My Website</h1>
+    <h1>Explore The World With Us</h1>
 </header>
 
-<div class="content">
-    <h2>Hello World!</h2>
-    <p>This is my first website hosted on GitHub Pages.</p>
+<!-- Navigation -->
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Destinations</a>
+    <a href="#">Packages</a>
+    <a href="#">Contact</a>
+</nav>
 
-    <p>You can edit this text and update your site any time.</p>
-</div>
+<!-- Top Destinations Section -->
+<section class="section">
+    <h2>Top Destinations</h2>
 
+    <div class="grid">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1526772662000-3f88f10405ff" alt="Paris">
+            <h3>Paris, France</h3>
+            <p>The city of love, culture, and stunning architecture.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090" alt="Maldives">
+            <h3>Maldives</h3>
+            <p>Crystal-clear waters and white-sand beaches await you.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1528490060256-c345efae444c" alt="Tokyo">
+            <h3>Tokyo, Japan</h3>
+            <p>A perfect blend of tradition and modern technology.</p>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section" style="background: white;">
+    <h2>Why Travel With Us?</h2>
+    <p style="max-width: 700px; margin: auto; color: #444;">
+        We bring you the best travel experiences with premium packages, 
+        handpicked destinations, and unforgettable journeys. Whether you're 
+        planning a family vacation, honeymoon, adventure trip, or weekend getaway,
+        we are here to make your experience special and stress-free.
+    </p>
+</section>
+
+<!-- Footer -->
 <footer>
-    © 2025 My Website | Hosted on GitHub Pages
+    © 2025 Dream Travel | Designed for Demo Purposes
 </footer>
 
 </body>
